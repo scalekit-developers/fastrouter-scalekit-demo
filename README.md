@@ -3,7 +3,7 @@
 A small TypeScript CLI that proves the integration pattern we want:
 
 - **FastRouter** handles the LLM call through its OpenAI-compatible chat completions API.
-- **Scalekit AgentKit** handles OAuth, connected accounts, scoped tool discovery, and tool execution.
+- **Scalekit** handles OAuth, connected accounts, scoped tool discovery, and tool execution.
 
 Scalekit provides auth and actions on behalf of users, with 600+ connectors and 35,000+ tools.
 

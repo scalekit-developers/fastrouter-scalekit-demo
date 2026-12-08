@@ -1,6 +1,6 @@
-# Add Scalekit AgentKit tools to your FastRouter agent
+# Add Scalekit tools to your FastRouter agent
 
-Scalekit AgentKit gives your FastRouter agent access to OAuth-connected services — Gmail, GitHub, Slack, and more — without writing OAuth code per integration. Scalekit handles token storage, tool discovery, and tool execution. Your agent's job is to pick tools, execute them, and loop until done.
+Scalekit gives your FastRouter agent access to OAuth-connected services — Gmail, GitHub, Slack, and more — without writing OAuth code per integration. Scalekit handles token storage, tool discovery, and tool execution. Your agent's job is to pick tools, execute them, and loop until done.
 
 FastRouter's OpenAI-compatible API means the integration is one configuration change: point the OpenAI SDK's `baseURL` at FastRouter.
 
@@ -10,7 +10,7 @@ FastRouter's OpenAI-compatible API means the integration is one configuration ch
 
 ## What Scalekit adds
 
-Without Scalekit, each tool integration (Gmail, GitHub, Slack) needs its own OAuth flow, token storage, and API wrapper. Scalekit AgentKit handles all three:
+Without Scalekit, each tool integration (Gmail, GitHub, Slack) needs its own OAuth flow, token storage, and API wrapper. Scalekit handles all three:
 
 - **Connected accounts** — Scalekit stores per-user OAuth tokens for each service.
 - **Tool discovery** — `listScopedTools` returns tool schemas already in OpenAI function-calling format. Pass them directly to FastRouter.
@@ -288,5 +288,5 @@ npm start "Summarize all open pull requests assigned to me on GitHub"
 ## Resources
 
 - [Sample repository](https://github.com/scalekit-developers/fastrouter-scalekit-demo)
-- [Scalekit AgentKit docs](https://docs.scalekit.com/agentkit)
+- [Scalekit docs](https://docs.scalekit.com/agentkit)
 - [Scalekit dashboard](https://app.scalekit.com)
