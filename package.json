@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@scalekit-sdk/node": "2.5.1",
+    "@scalekit-sdk/node": "^2.24.0",
     "dotenv": "^16.0.0",
     "openai": "^4.0.0"
   },
